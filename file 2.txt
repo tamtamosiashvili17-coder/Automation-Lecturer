@@ -1,2 +1,3 @@
 gamarjoba 9
 გიორგი
+automated testing
